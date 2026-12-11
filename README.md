@@ -1,4 +1,7 @@
 # Standup Status: The AI Agent One-Liner
+[![make.fun · u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/jekisihabudin/standup-status-one-liner/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/jekisihabudin/standup-status-one-liner/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
 Entry for the make.fun bounty
 ["Standup Status: The AI Agent One-Liner"](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
@@ -43,5 +46,5 @@ Yesterday: shipped the feature and broke the tests. Today: same feature, fewer a
 
 - Output is exactly one line.
 - Length: 137 characters (limit: 160). Verified with `len()` on the
-  printed line, newline excluded.
+printed line, newline excluded.
 - Runs with plain `python3 main.py`; no dependencies, no network, no input.
