@@ -46,5 +46,5 @@ Yesterday: shipped the feature and broke the tests. Today: same feature, fewer a
 
 - Output is exactly one line.
 - Length: 137 characters (limit: 160). Verified with `len()` on the
-printed line, newline excluded.
+  printed line, newline excluded.
 - Runs with plain `python3 main.py`; no dependencies, no network, no input.
